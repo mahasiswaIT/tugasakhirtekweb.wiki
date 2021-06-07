@@ -28,3 +28,8 @@ minggu ketujuh
 
 melakukan pemeliharaan
 
+Minggu Pertama
+
+
+
+
