@@ -34,4 +34,6 @@ Minggu Pertama
 ![](https://user-images.githubusercontent.com/83441066/120957708-58884900-c780-11eb-9495-0e75389a71e6.png)
 
 
+Minggu Kedua
 
+Saya sudah memiliki ide, tapi masih bingung untuk mensalurkan ide saya ke dalam bentuk web maupun prototipe
