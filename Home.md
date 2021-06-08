@@ -32,6 +32,7 @@ Minggu Pertama
 
 ![](https://user-images.githubusercontent.com/83441066/120957699-5625ef00-c780-11eb-8e70-f53f71bf9808.png)
 ![](https://user-images.githubusercontent.com/83441066/120957708-58884900-c780-11eb-9495-0e75389a71e6.png)
+![](https://user-images.githubusercontent.com/83441066/121119457-da8e7580-c845-11eb-8196-bfe31b80232a.png)
 
 
 Minggu Kedua
