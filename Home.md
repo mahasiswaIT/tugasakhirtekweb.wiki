@@ -22,3 +22,11 @@ Dasboard
 Minggu Kedua
 
 Saya sudah memiliki ide, tapi masih bingung untuk mensalurkan ide saya ke dalam bentuk web maupun prototipe
+
+Minggu ketiga 
+
+Saya sudah membuat page login 
+
+Minggu keempat
+
+Saya baru sudah memasukan UIKit di codingan saya
